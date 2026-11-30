@@ -111,7 +111,7 @@ I recently started using GitHub, so these numbers are small for now. They are pu
 
 <br>
 
-<img src="assets/footer.svg" alt="Crafted with curiosity & code by Darshana D." width="100%">
+<img src="assets/footer.svg" alt="Crafted with curiosity & code by Darshana.D" width="100%">
 
 <!--
 **Darshana-Projects/Darshana-Projects** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
