@@ -97,6 +97,8 @@ I recently started using GitHub, so these numbers are small for now. They are pu
 
 </div>
 
+<img src="https://raw.githubusercontent.com/Darshana-Projects/Darshana-Projects/output/github-snake-dark.svg" alt="Contribution snake animation" width="100%">
+
 > If a stats card does not load, GitHub's stats service may be busy. Refresh the page later.
 
 <img src="assets/divider.svg" alt="" width="100%">
