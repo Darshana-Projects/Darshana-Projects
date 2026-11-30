@@ -28,14 +28,11 @@ I am continuously learning and looking for opportunities to improve my knowledge
 
 ## 🌱 Currently Learning
 
-| Topic | Status |
-|:--|:--|
-| 🐍 Python | 🟣 Currently Learning |
-| 🗄️ SQL | 🟣 Currently Learning |
-| 📊 Data Analytics | 🟣 Currently Learning |
-| 📈 Data Visualization | 🟣 Currently Learning |
+<img src="assets/learning.svg" alt="Currently Learning: Python, SQL, Data Analytics, Data Visualization" width="100%">
 
-<img src="assets/divider.svg" alt="" width="100%">
+
+<img src="assets/divider.svg" 
+  alt="" width="100%">
 
 ## 🛠️ Tech Stack
 
