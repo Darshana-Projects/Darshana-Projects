@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Darshana D. - B.Sc. Data Science Student | Aspiring Data Analyst" width="100%">
+<img src="assets/banner.svg" alt="Darshana.D - B.Sc. Data Science Student | Aspiring Data Analyst" width="100%">
 
 <br>
 
