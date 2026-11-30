@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 320" width="820" height="320" role="img" aria-label="Currently Learning: Python, SQL, Data Analytics, Data Visualization">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07030f"/><stop offset=".6" stop-color="#14062b"/><stop offset="1" stop-color="#07030f"/></linearGradient>
+<linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset=".5" stop-color="#38bdf8"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+</defs>
+<rect width="820" height="320" rx="16" fill="url(#bg)"/>
+<rect x="1" y="1" width="818" height="318" rx="16" fill="none" stroke="#a855f7" stroke-opacity=".35" stroke-width="2"/>
+<text x="40" y="44" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" letter-spacing="4" fill="#a855f7">GROWING EVERY DAY</text>
+<text x="40" y="84" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="600" fill="#ece8f6">Python</text>
+<rect x="250" y="72" width="360" height="10" rx="5" fill="#ffffff" fill-opacity=".08"/>
+<g clip-path="url(#c0)"><rect y="72" width="144" height="10" rx="5" fill="url(#bar)"><animate attributeName="x" values="250;466;250" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="3.2s" begin="-0.0s" repeatCount="indefinite"/></rect></g>
+<clipPath id="c0"><rect x="250" y="72" width="360" height="10" rx="5"/></clipPath>
+<circle cx="650" cy="77" r="4" fill="#38bdf8"><animate attributeName="opacity" values="1;.25;1" dur="1.6s" begin="-0.0s" repeatCount="indefinite"/></circle>
+<text x="662" y="82" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#38bdf8">Currently Learning</text>
+<text x="40" y="142" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="600" fill="#ece8f6">SQL</text>
+<rect x="250" y="130" width="360" height="10" rx="5" fill="#ffffff" fill-opacity=".08"/>
+<g clip-path="url(#c1)"><rect y="130" width="144" height="10" rx="5" fill="url(#bar)"><animate attributeName="x" values="250;466;250" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="3.2s" begin="-0.5s" repeatCount="indefinite"/></rect></g>
+<clipPath id="c1"><rect x="250" y="130" width="360" height="10" rx="5"/></clipPath>
+<circle cx="650" cy="135" r="4" fill="#38bdf8"><animate attributeName="opacity" values="1;.25;1" dur="1.6s" begin="-0.5s" repeatCount="indefinite"/></circle>
+<text x="662" y="140" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#38bdf8">Currently Learning</text>
+<text x="40" y="200" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="600" fill="#ece8f6">Data Analytics</text>
+<rect x="250" y="188" width="360" height="10" rx="5" fill="#ffffff" fill-opacity=".08"/>
+<g clip-path="url(#c2)"><rect y="188" width="144" height="10" rx="5" fill="url(#bar)"><animate attributeName="x" values="250;466;250" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="3.2s" begin="-1.0s" repeatCount="indefinite"/></rect></g>
+<clipPath id="c2"><rect x="250" y="188" width="360" height="10" rx="5"/></clipPath>
+<circle cx="650" cy="193" r="4" fill="#38bdf8"><animate attributeName="opacity" values="1;.25;1" dur="1.6s" begin="-1.0s" repeatCount="indefinite"/></circle>
+<text x="662" y="198" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#38bdf8">Currently Learning</text>
+<text x="40" y="258" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="600" fill="#ece8f6">Data Visualization</text>
+<rect x="250" y="246" width="360" height="10" rx="5" fill="#ffffff" fill-opacity=".08"/>
+<g clip-path="url(#c3)"><rect y="246" width="144" height="10" rx="5" fill="url(#bar)"><animate attributeName="x" values="250;466;250" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="3.2s" begin="-1.5s" repeatCount="indefinite"/></rect></g>
+<clipPath id="c3"><rect x="250" y="246" width="360" height="10" rx="5"/></clipPath>
+<circle cx="650" cy="251" r="4" fill="#38bdf8"><animate attributeName="opacity" values="1;.25;1" dur="1.6s" begin="-1.5s" repeatCount="indefinite"/></circle>
+<text x="662" y="256" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#38bdf8">Currently Learning</text>
+</svg>
